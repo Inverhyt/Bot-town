@@ -2,6 +2,10 @@
 
 A cozy phone web game (installable PWA). Plain HTML/CSS/JS — no build step.
 
+## v63
+- **Pi relay** — updated the Cloudflare quick-tunnel URL in `config.js` after the old trycloudflare address went down.
+- Service worker: `bot-town-v63`.
+
 ## v62 (Update 8)
 - **Loria's study** — a new room (scene id `loria-read`) behind the far-left wooden door of the main room. The v59 nook items (reading chair with lamp and side table, the "currently reading" sign, the flower press) moved in from the house floor, are painted into a fully furnished room (v2 art: desk built against the back wall with the flower press, armchair nook by the window, the sign beside the door — furniture against walls, rugs and clutter like Olithia's house), and keep their taps (zones over the painted items). Her bedroom keeps its own room behind the round door in the middle entry room. Art: `assets/loria-study-v2.webp` (+ `-night`).
 - **House edges** — Loria's cutaway (`loria-house-v5*.webp`) has a clean anti-aliased silhouette and a soft ground shadow, like Olithia's house; the dark stair-step fringe and stray bits are gone.

@@ -5,7 +5,7 @@
 window.BOT_TOWN = {
   // v51: live chat relay on the Pi (README: the visitor key is public by design; bot tokens never ship here).
   // The quick-tunnel address changes when the tunnel restarts: just update url. Set url to "" to turn live chat off.
-  relay: { url: "https://rear-algorithm-undertake-salmon.trycloudflare.com", key: "X5xP3hd2vbaUx557-bTQ9A" },
+  relay: { url: "https://optical-beats-outlined-modifications.trycloudflare.com", key: "X5xP3hd2vbaUx557-bTQ9A" },
   blueStar: { label: "" }, // v32: the little blue star. Add a name here if you like; tapping shows 💙
   title: "Bot Town",
   player: "olithia", // whose sprite visits the burrow
